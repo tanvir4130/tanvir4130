@@ -3,6 +3,8 @@
 CSE student at **Daffodil International University**, Dhaka, Bangladesh.
 I build practical projects and compete in programming contests.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tanvir_Rahman-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanvir-rahman-00471b355)
+
 ## 🚀 Featured Project
 
 ### [Bangladesh Route Planner](https://bangladesh-route-planner.vercel.app)
